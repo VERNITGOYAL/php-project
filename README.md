@@ -1,5 +1,5 @@
 # My Project
-
+This SRS specifies requirements for a web-based Notes Management System designed for Gautam Buddha University (GBU) students and faculty. The system enables secure upload, organization by course code (e.g., CSE301 Algorithms, CS401 Networks), search, rating through likes, and discovery of academic notes (PDFs only).
 ## Setup Instructions
 
 ### Frontend (React)
